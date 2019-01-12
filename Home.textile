@@ -1,0 +1,8 @@
+This is for my Admin Bot: 
+
+***
+The Admin Bot is used for normal every day moderation for basic begginers in the index.js coding world, the bot has taken over 3.5 weeks to build it and it's still getting worked on.
+
+***
+## To install the modules you'll need do <pre><code>npm -i package.json</code></pre> in the adminbot folder
+<pre><code>npm -i package.json</code></pre>
